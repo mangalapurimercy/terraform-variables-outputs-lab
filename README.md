@@ -1,7 +1,7 @@
 # Terraform – Variables and Outputs Lab
 
 ## Task
-Generate a lab report file from the `terraform_lab` and `environment` input variables, expose the generated path as an output, apply once with defaults and once with different inputs.
+Generate a lab report file from the terraform_lab and environment input variables, expose the generated path as an output, apply once with defaults and once with different inputs.
 
 ## Files
 | File | Purpose |
